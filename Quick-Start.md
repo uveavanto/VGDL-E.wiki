@@ -1,6 +1,6 @@
 To compile and run this project you will need:
 * A PC running windows
-* Visual Studio
+* Visual Studio installed
 * OpenframeWorks installed
 * (Optional) a Github desktop client
 
