@@ -6,7 +6,7 @@ To compile and run this project you will need:
 
 A good setup guide for downloading visual studio and installing openframeworks can be found [here.](http://openframeworks.cc/setup/vs/)
 
-Once you have openframeworks setup and working clone this repo [ https://github.com/uveavanto/VGDL-E] into your openframeworks/apps/myapps folder.
+Once you have openframeworks setup and working clone this repo [https://github.com/uveavanto/VGDL-E] into your openframeworks/apps/myapps folder.
 
 You can open the project by double clicking "VgdlLevelBuilder.vcxproj"
 
