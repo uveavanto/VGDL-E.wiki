@@ -2,7 +2,7 @@ To compile and run this project you will need:
 * A PC running windows
 * Visual Studio installed
 * OpenframeWorks installed
-* (Optional) a Github desktop client
+* (Optional) The Github desktop client
 
 A good setup guide for downloading visual studio and installing openframeworks can be found [here.](http://openframeworks.cc/setup/vs/)
 
